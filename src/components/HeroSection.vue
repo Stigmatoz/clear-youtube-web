@@ -30,6 +30,21 @@
           <li><b>{{ stats.users }}</b> users</li>
           <li><b>0</b> data collected</li>
         </ul>
+        <a
+          class="tooltivity"
+          href="https://tooltivity.com/extensions/clean-youtube"
+          target="_blank"
+          rel="noopener"
+          title="Reviewed and tested by Tooltivity"
+          aria-label="Clean YouTube review on Tooltivity (opens in new tab)"
+        >
+          <img
+            src="https://tooltivity.com/api/widgets/embed-image/v1/featured.svg?extension=clean-youtube&theme=light"
+            alt="Tooltivity - Tested and reviewed by Tooltivity"
+            width="225"
+            height="50"
+          />
+        </a>
       </div>
 
       <div class="demo">
@@ -145,11 +160,11 @@ h1 {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  gap: 8px 28px;
-  margin: 24px 0 0;
+  gap: 10px 36px;
+  margin: 28px 0 0;
   padding: 0;
   list-style: none;
-  font-size: 13px;
+  font-size: 15px;
   color: var(--muted);
 }
 .proof b {
@@ -160,6 +175,15 @@ h1 {
   color: #f2a91e;
   letter-spacing: 1px;
   margin-right: 4px;
+}
+.tooltivity {
+  display: block;
+  margin-top: 20px;
+  line-height: 0;
+}
+.tooltivity img {
+  width: 225px;
+  height: 50px;
 }
 
 /* demo */
